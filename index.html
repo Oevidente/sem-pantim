@@ -3,134 +3,532 @@
 
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- Estilo geral -->
-  <link rel="stylesheet" href="./style/style.css">
-  <!-- Estilo dark mode -->
-  <!-- <link rel="stylesheet" href="./style/dark.css"> -->
-  <!-- Estilo de texto -->
-  <link rel="stylesheet" href="./style/text.css">
-  <!-- Estilo de cores -->
-  <link rel="stylesheet" href="./style/color.css">
-  <!-- Estilo de efeitos -->
-  <link rel="stylesheet" href="./style/fx.css">
-  <!-- Estilo de hover -->
-  <link rel="stylesheet" href="./style/hover.css">
-  <!-- Estilo de foco -->
-  <link rel="stylesheet" href="./style/focus.css">
-  <!-- Estilo de z-index -->
-  <link rel="stylesheet" href="./style/z-index.css">
-  <!-- Estilo de fundo -->
-  <link rel="stylesheet" href="./style/fundo.css">
-  <!-- Estilo de mobile -->
-  <link rel="stylesheet" href="./style/mobile.css">
-  <title>Bem vindo ao Programação Sem Pantim</title>
+  <title>Bem-vindo ao Programação Sem Pantim</title>
+  <meta name="description" content="Grupo de programadores desde setembro de 2021 que compartilha conhecimento de forma simples, direta e sem pantim. Lógica, Portugol, JavaScript, Python, Java, PHP e C.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Bem-vindo ao Programação Sem Pantim">
+  <meta property="og:description" content="Somos um grupo de cerca de 50 programadores que compartilha conhecimento de forma simples e direta, sem linguagem muito técnica — Sem Pantim.">
+  <meta property="og:image" content="public/assets/aistudio/media-generation-andre-programando-fiel-0-462d2c5d-c6ce-460c-85da-2718383b3664_2b7072eb.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=ABeeZee&family=Cabin:wght@600;700&family=Khand:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="./style/main.css">
+  <script src="./scripts/main.js" defer></script>
 </head>
 
-<body>
-  <!-- Menu no topo do site -->
-  <nav>
-    <div class="logo"></div>
-    <input class="btnLogin labelSmall" type="button" value="Entrar">
-  </nav>
-  <!-- Primeiro bloco -->
-  <div class="trecho1">
-    <section class="container">
-      <!-- Introdução ao que é o Sem Pantim -->
-      <article class="sobre">
-        <h1 class="firstHeader">O que é o
-          <br>
-          Programação Sem Pantim?
-        </h1>
-        <p class="textMedium">Somos um grupo de programadores que decidiu compartilhar os nossos conhecimentos de forma simples e direta, sem linguagem muito técnica, ou seja, Sem Pantim. Esperando assim tornar o aprendizado mais fácil.
-          <br>
-          <br>
-          Começamos com uma pequena turma em setembro de 2021 na qual a gente falava sobre lógica de programação, hardwares e seu funcionamento, e conceitos básicos de programação utilizando o Portugol e logo depois o JavaScript.
-          <br>
-          <br>
-          Criamos um canal no YouTube onde disponibilizamos nossas reuniões gravadas e a resolução de exercícios.
-          <br>
-          <br>
-          Atualmente somos por volta de 50 programadores, de Jr’s à Sêniors, que dominam as mais diversas linguagens (JavaScript, Python, Java, PHP, C).
-        </p>
-      </article>
-      <img src="img/artImg.png" alt="Programadora trabalhando" class="artImg">
+<body id="topo">
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Navegação enxuta e fixa -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#topo" class="brand-link" aria-label="Programação Sem Pantim — Voltar ao início">
+        <img
+          src="public/assets/aistudio/logo-sem-pantim-A_55b05694.png"
+          alt="Programação Sem Pantim"
+          width="1500"
+          height="760"
+          class="brand-logo"
+        >
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+        aria-label="Abrir menu de navegação"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav id="nav-menu" class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a href="#o-que-e">O que é</a></li>
+          <li><a href="#equipe">Equipe</a></li>
+          <li><a href="#video">Vídeo</a></li>
+          <li><a href="#participar">Participar</a></li>
+        </ul>
+
+      </nav>
+    </div>
+
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- 1. EXPOSIÇÃO INTRODUTÓRIA: Parede clara + grade modular -->
+    <section id="o-que-e" class="exhibition-intro" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-modular">
+          <div class="hero-text-block">
+            <span class="eyebrow">Comunidade de programação</span>
+            <h1 id="hero-title">
+              O que é o <span class="highlight">Programação Sem Pantim?</span>
+            </h1>
+
+            <div class="narrow-copy">
+              <p>
+                Somos um grupo de programadores que compartilha conhecimento de forma simples e direta, sem linguagem muito técnica — ou seja, <strong class="highlight">Sem Pantim</strong> — para tornar o aprendizado mais fácil.
+              </p>
+              <p>
+                Começamos em setembro de 2021 falando de lógica de programação, hardware e conceitos básicos com Portugol e JavaScript.
+              </p>
+            </div>
+
+            <p class="meta-line">Setembro de 2021 · ~50 programadores · Canal no YouTube</p>
+
+            <div class="hero-actions">
+              <a href="#participar" class="btn-primary">Quero participar</a>
+              <a href="#video" class="btn-secondary">Assistir ao vídeo</a>
+            </div>
+          </div>
+
+          <!-- Imagem documental em recorte reto, sem moldura decorativa -->
+          <div class="doc-image-cell">
+            <img
+              src="public/assets/aistudio/media-generation-andre-programando-fiel-0-462d2c5d-c6ce-460c-85da-2718383b3664_2b7072eb.jpg"
+              alt="André programando em um notebook com editor de código aberto sobre uma mesa de madeira"
+              width="1920"
+              height="1280"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </div>
+        </div>
+
+        <!-- Módulos 4:3 alternando detalhe, célula de respiro sem texto e detalhe -->
+        <div class="modular-triptych reveal">
+          <article class="module-cell module-cell--stone">
+            <span class="eyebrow">Setembro de 2021</span>
+            <h3>Lógica, hardware, Portugol e JavaScript</h3>
+            <p class="meta-line">Turma inicial · Reuniões gravadas e exercícios</p>
+          </article>
+
+          <!-- Célula de respiro sem foto e sem texto: curva do rio Capibaribe, sol simples e folhas de mata -->
+          <div class="breath-cell" aria-hidden="true">
+            <svg viewBox="0 0 400 300" fill="none">
+              <path d="M-16 186 C 58 128, 128 228, 212 162 C 284 106, 338 158, 416 116" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"/>
+              <path d="M-16 208 C 66 154, 136 248, 224 184 C 292 132, 344 176, 416 140" stroke="currentColor" stroke-width="0.9" stroke-dasharray="4 7" stroke-linecap="round"/>
+              <circle cx="308" cy="76" r="23" stroke="currentColor" stroke-width="1.05"/>
+              <circle cx="308" cy="76" r="6.5" stroke="currentColor" stroke-width="1.05"/>
+              <path d="M56 254 C 66 232, 86 220, 106 218 C 96 238, 78 250, 56 254 Z" stroke="currentColor" stroke-width="1.05" stroke-linejoin="round"/>
+              <path d="M56 254 L 94 226" stroke="currentColor" stroke-width="0.85" stroke-linecap="round"/>
+              <path d="M108 258 C 118 242, 134 236, 150 238 C 138 252, 124 258, 108 258 Z" stroke="currentColor" stroke-width="0.95" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <article class="module-cell module-cell--mata">
+            <span class="eyebrow eyebrow--mata">Cerca de 50 programadores</span>
+            <h3>De Jr’s a Sêniors em diversas linguagens</h3>
+            <p class="meta-line">JavaScript · Python · Java · PHP · C</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- Divisória pernambucana: faixa discreta em padrão geométrico de cobogó/ladrilho -->
+      <div class="pe-divider" aria-hidden="true">
+        <svg viewBox="0 0 1200 28" preserveAspectRatio="none" fill="none">
+          <defs>
+            <pattern id="cobogo-band-top" width="28" height="28" patternUnits="userSpaceOnUse">
+              <rect x="0.5" y="0.5" width="27" height="27" stroke="currentColor" stroke-width="0.7"/>
+              <circle cx="14" cy="14" r="6.5" stroke="currentColor" stroke-width="0.7"/>
+              <path d="M14 2 V7.5 M14 20.5 V26 M2 14 H7.5 M20.5 14 H26" stroke="currentColor" stroke-width="0.7"/>
+            </pattern>
+          </defs>
+          <rect width="1200" height="28" fill="url(#cobogo-band-top)"/>
+        </svg>
+      </div>
     </section>
-  </div>
-  <!-- Apresenta alguns programadores -->
-  <section class="profiles">
-    <div class="fundo">
-      <h1 class="headingLarger">Alguns dos nossos</h1>
-      <div class="progs">
-        <div class="prog">
-          <div class="imgProg">
-            <img src="img/André.png" alt="André - Front-end Developer" class="imgProg">
+
+    <!-- 2. EQUIPE: Verde mata suave, retratos em módulos 4:3 -->
+    <section id="equipe" class="team-section" aria-labelledby="team-title">
+      <div class="container reveal">
+        <div class="section-header-editorial">
+          <div>
+            <span class="eyebrow eyebrow--mata">De Jr’s a Sêniors</span>
+            <h2 id="team-title">Alguns dos nossos</h2>
           </div>
-          <p class="labelMedium">André</p>
-          <p class="textLarge">Front-end Developer</p>
+          <p class="meta-line">Front-end · Fullstack · Back-end</p>
         </div>
-        <div class="prog">
-          <div class="imgProg ">
-            <img src="img/Gildo.png" alt="Gildo - Front-end Developer" class="imgProg ">
-          </div>
-          <p class="labelMedium ">Gildo</p>
-          <p class="textLarge ">Fullstack Developer</p>
-        </div>
-        <div class="prog">
-          <div class="imgProg ">
-            <img src="img/Alice.png" alt="Alice - Front-end Developer" class="imgProg ">
-          </div>
-          <p class="labelMedium ">Alice</p>
-          <p class="textLarge ">Back-end Developer</p>
+
+        <div class="team-grid">
+          <article class="portrait-module">
+            <div class="portrait-stage">
+              <img
+                src="img/andre.webp"
+                alt="Foto de André, Front-end Developer"
+                width="252"
+                height="252"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="portrait-caption">
+              <span class="eyebrow eyebrow--mata">Front-end Developer</span>
+              <h3>André</h3>
+              <p class="meta-line">Programação Sem Pantim</p>
+            </div>
+          </article>
+
+          <article class="portrait-module">
+            <div class="portrait-stage">
+              <img
+                src="img/gildo.webp"
+                alt="Foto de Gildo, Fullstack Developer"
+                width="252"
+                height="252"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="portrait-caption">
+              <span class="eyebrow eyebrow--mata">Fullstack Developer</span>
+              <h3>Gildo</h3>
+              <p class="meta-line">Programação Sem Pantim</p>
+            </div>
+          </article>
+
+          <article class="portrait-module">
+            <div class="portrait-stage">
+              <img
+                src="img/alice.webp"
+                alt="Foto de Alice, Back-end Developer"
+                width="252"
+                height="252"
+                loading="lazy"
+                decoding="async"
+              >
+            </div>
+            <div class="portrait-caption">
+              <span class="eyebrow eyebrow--mata">Back-end Developer</span>
+              <h3>Alice</h3>
+              <p class="meta-line">Programação Sem Pantim</p>
+            </div>
+          </article>
         </div>
       </div>
-    </div>
-  </section>
-  <!-- Call to Action -->
-  <section class="CTA">
-    <h1 class="headingExtraLarge">Venha agora participar!</h1>
-    <div class="inputsCTA">
-      <input type="email" name="email" class="email textSmall" placeholder="seuemail@exemplo.com">
-      <!-- manter classe green-400 por enquanto -->
-      <input class="inputBtn green-400 labelSmall" type="button" value="QUERO ME JUNTAR!">
-    </div>
-  </section>
-  <!-- Video explicando o que é o Sem Pantim -->
-  <section class="video-container">
-    <iframe width="910.22" height="512" src="https://www.youtube.com/embed/6iltDZoIO8s" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-  </section>
-  <article class="slogan">
-    <div class="fundo">
-      <h1 class="headingLarger">Aprenda a programar
-        com uma didática simples
-        e sem pantim</h1>
-      <p class="textLarge">Nossas aulas estão disponíveis no nosso canal do Youtube.
-        Para mais dicas e curiosidades siga-nos no Instagram.</p>
-    </div>
-  </article>
-  <footer>
-    <div class="footer">
-      <div class="col1">
-        <div class="logoLg"></div>
-        <textarea name="message" id="message" cols="60" rows="15" placeholder="Digite a sua mensagem aqui" class="textSmall"></textarea>
-        <input type="button" value="QUERO ME JUNTAR!" class="inputBtn labelSmall">
+    </section>
+
+    <!-- 3. SALA DE PROJEÇÃO: Azul-petróleo sangrando de borda a borda, sem textura nem parágrafo -->
+    <section id="video" class="projection-room" aria-labelledby="video-title">
+      <div class="container reveal">
+        <div class="projection-header">
+          <span class="eyebrow eyebrow--bone">Canal no YouTube</span>
+          <h2 id="video-title">Reuniões gravadas e exercícios</h2>
+        </div>
+
+        <div class="video-facade">
+          <button
+            type="button"
+            class="video-facade-btn"
+            data-video-id="6iltDZoIO8s"
+            aria-label="Reproduzir vídeo de apresentação do Programação Sem Pantim no YouTube"
+          >
+            <img
+              src="https://i.ytimg.com/vi/6iltDZoIO8s/hqdefault.jpg"
+              alt="Miniatura do vídeo de apresentação do Programação Sem Pantim"
+              width="480"
+              height="360"
+              loading="lazy"
+              decoding="async"
+              class="video-facade-thumb"
+            >
+            <span class="video-play-badge">
+              <span class="video-play-circle" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5.5v13l11-6.5-11-6.5Z"/>
+                </svg>
+              </span>
+              <span class="video-play-text">Assistir ao vídeo</span>
+            </span>
+          </button>
+        </div>
       </div>
-      <div class="col2">
-        <h2 class="headingLarge">Nos encontre no GitHub</h2>
-        <section class="gits textLarge">
-          <a href="https://github.com/oevidente" target="_blank" rel="external">@oevidente</a>
-          <a href="https://github.com/gildoneto" target="_blank" rel="external">@gildoneto</a>
-          <a href="https://github.com/alicefms" target="_blank" rel="external">@alicefms</a>
-          <a href="https://github.com/barbarafigueiroa" target="_blank" rel="external">@barbarafigueiroa</a>
-          <a href="https://github.com/lolifalcao" target="_blank" rel="external">@lolifalcao</a>
-          <a href="https://github.com/rodrigobagage" target="_blank" rel="external">@rodrigobagage</a>
-          <a href="https://github.com/brunosantiago" target="_blank" rel="external">@brunosantiago</a>
-          <a href="https://github.com/manumicheli" target="_blank" rel="external">@manumicheli</a>
-          <a href="https://github.com/ruandias" target="_blank" rel="external">@ruandias</a>
-          <a href="https://github.com/rasjuliocesar" target="_blank" rel="external">@rasjuliocesar</a>
-          <a href="https://github.com/wesleyara" target="_blank" rel="external">@wesleyara</a>
-        </section>
+    </section>
+
+    <!-- 4. DIDÁTICA: Célula de respiro com ladrilho/horizonte + coluna estreita de texto -->
+    <article class="didactics-section" aria-labelledby="slogan-title">
+      <div class="container reveal">
+        <div class="didactics-grid">
+          <!-- Célula de respiro sem foto e sem texto: cobogó/ladrilho pernambucano, horizonte do litoral e folhas de mata -->
+          <div class="breath-cell" aria-hidden="true">
+            <svg viewBox="0 0 400 300" fill="none">
+              <defs>
+                <pattern id="ladrilho-cell" width="36" height="36" patternUnits="userSpaceOnUse">
+                  <rect x="0.5" y="0.5" width="35" height="35" stroke="currentColor" stroke-width="0.6"/>
+                  <path d="M18 3 L33 18 L18 33 L3 18 Z" stroke="currentColor" stroke-width="0.65"/>
+                  <circle cx="18" cy="18" r="4" stroke="currentColor" stroke-width="0.6"/>
+                </pattern>
+              </defs>
+              <rect width="400" height="164" fill="url(#ladrilho-cell)" opacity="0.48"/>
+              <line x1="0" y1="208" x2="400" y2="208" stroke="currentColor" stroke-width="1.15"/>
+              <path d="M262 208 A 22 22 0 0 1 306 208" fill="#faf8f3" stroke="currentColor" stroke-width="1.1"/>
+              <path d="M18 232 C 92 224, 152 242, 228 232 C 296 222, 344 238, 392 228" stroke="currentColor" stroke-width="0.95" stroke-linecap="round"/>
+              <path d="M44 268 C 58 248, 78 238, 98 238 C 86 256, 66 266, 44 268 Z" stroke="currentColor" stroke-width="1" stroke-linejoin="round"/>
+              <path d="M44 268 L 84 244" stroke="currentColor" stroke-width="0.85" stroke-linecap="round"/>
+              <path d="M98 272 C 110 258, 126 252, 142 254 C 130 266, 114 272, 98 272 Z" stroke="currentColor" stroke-width="0.95" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <div class="didactics-copy-cell">
+            <span class="eyebrow">Didática sem pantim</span>
+            <h2 id="slogan-title">
+              Aprenda a programar com uma didática simples e <span class="highlight">sem pantim</span>
+            </h2>
+
+            <div class="narrow-copy">
+              <p>
+                Nossas aulas estão disponíveis no nosso canal do YouTube. Para mais dicas e curiosidades, siga-nos no Instagram.
+              </p>
+            </div>
+
+            <div class="social-actions">
+              <a
+                href="https://www.youtube.com/watch?v=6iltDZoIO8s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn social-btn--youtube"
+              >
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.75 12 4.75 12 4.75s-5.93 0-7.64.49A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.49 7.64.49 7.64.49s5.93 0 7.64-.49a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.1V8.9l5.5 3.1-5.5 3.1Z"/>
+                </svg>
+                <span>Canal no YouTube</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-btn social-btn--instagram"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+                </svg>
+                <span>Seguir no Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Divisória pernambucana em baixa opacidade separando a didática do convite -->
+      <div class="pe-divider pe-divider--stone" aria-hidden="true">
+        <svg viewBox="0 0 1200 28" preserveAspectRatio="none" fill="none">
+          <defs>
+            <pattern id="cobogo-band-join" width="28" height="28" patternUnits="userSpaceOnUse">
+              <rect x="0.5" y="0.5" width="27" height="27" stroke="currentColor" stroke-width="0.7"/>
+              <path d="M14 2 L26 14 L14 26 L2 14 Z" stroke="currentColor" stroke-width="0.7"/>
+            </pattern>
+          </defs>
+          <rect width="1200" height="28" fill="url(#cobogo-band-join)"/>
+        </svg>
+      </div>
+    </article>
+
+    <!-- 5. PARTICIPAR: Card claro cor de papel, convite calmo -->
+    <section id="participar" class="join-section" aria-labelledby="join-title">
+      <div class="container reveal">
+        <div class="join-card">
+          <div class="join-card-header">
+            <span class="eyebrow">Convite aberto</span>
+            <h2 id="join-title">Venha agora participar!</h2>
+            <div class="narrow-copy">
+              <p>
+                Informe seu nome e e-mail para registrar seu interesse. Usamos seus dados apenas para entrar em contato sobre a comunidade e os próximos encontros.
+              </p>
+            </div>
+          </div>
+
+          <form id="join-form" class="unified-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="join-name">Nome</label>
+                <input
+                  id="join-name"
+                  name="name"
+                  type="text"
+                  required
+                  autocomplete="name"
+                  placeholder="Seu nome completo"
+                  aria-describedby="join-name-error"
+                >
+                <p id="join-name-error" class="field-error" data-error-for="name" hidden></p>
+              </div>
+
+              <div class="form-field">
+                <label for="join-email">E-mail</label>
+                <input
+                  id="join-email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="seuemail@exemplo.com"
+                  aria-describedby="join-email-error"
+                >
+                <p id="join-email-error" class="field-error" data-error-for="email" hidden></p>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="join-message">Mensagem <span class="label-optional">(opcional)</span></label>
+              <textarea
+                id="join-message"
+                name="message"
+                rows="3"
+                placeholder="Conte o que você gostaria de aprender ou compartilhar"
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <p class="meta-line">Retorno direto pelo e-mail informado.</p>
+              <button type="submit" class="btn-primary">Quero me juntar!</button>
+            </div>
+
+            <div id="join-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. RODAPÉ: Verde mata profundo -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img
+            src="public/assets/aistudio/logo-sem-pantim-A-claro_0457d7aa.png"
+            alt="Programação Sem Pantim"
+            width="1500"
+            height="760"
+            loading="lazy"
+            decoding="async"
+            class="footer-logo"
+          >
+
+          <p class="footer-desc">
+            Grupo de programadores desde setembro de 2021 compartilhando conhecimento de forma simples, direta e sem pantim.
+          </p>
+
+          <div class="footer-actions">
+            <a href="#participar" class="btn-primary footer-cta">Quero participar</a>
+
+            <div class="footer-social">
+              <a
+                href="https://www.youtube.com/watch?v=6iltDZoIO8s"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link"
+              >
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.95C17.93 4.75 12 4.75 12 4.75s-5.93 0-7.64.49A2.75 2.75 0 0 0 2.42 7.2 28.8 28.8 0 0 0 2 12a28.8 28.8 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.95c1.71.49 7.64.49 7.64.49s5.93 0 7.64-.49a2.75 2.75 0 0 0 1.94-1.95A28.8 28.8 0 0 0 22 12a28.8 28.8 0 0 0-.42-4.81ZM10 15.1V8.9l5.5 3.1-5.5 3.1Z"/>
+                </svg>
+                <span>YouTube</span>
+              </a>
+
+              <a
+                href="https://www.instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="footer-social-link"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/>
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-github">
+          <h2>Nos encontre no GitHub</h2>
+          <p class="meta-line">Perfis de programadores da comunidade</p>
+
+          <ul class="github-grid">
+            <li>
+              <a class="github-link" href="https://github.com/oevidente" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@oevidente</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/gildoneto" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@gildoneto</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/alicefms" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@alicefms</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/barbarafigueiroa" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@barbarafigueiroa</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/lolifalcao" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@lolifalcao</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/rodrigobagage" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@rodrigobagage</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/brunosantiago" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@brunosantiago</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/manumicheli" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@manumicheli</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/ruandias" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@ruandias</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/rasjuliocesar" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@rasjuliocesar</span>
+              </a>
+            </li>
+            <li>
+              <a class="github-link" href="https://github.com/wesleyara" target="_blank" rel="noopener noreferrer">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.35 1.09 2.92.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.56 9.56 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+                <span>@wesleyara</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Programação Sem Pantim — Desde setembro de 2021.</p>
+        <a href="#topo" class="back-to-top">Voltar ao topo</a>
       </div>
     </div>
   </footer>
